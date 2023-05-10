@@ -34,7 +34,8 @@ Preferably use the one that your computer is using at the moment. You can know w
 ![](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/ubuntu-set-static-ip_hu66d0cd0955bb513414f5d8a269177aa9_96264_768x0_resize_q75_lanczos.jpg)
 
 # Router Configuration:
-This part is a little more complicated and mostly depends on what your ISP allows and where is the option for your router. You need to find the setting for DNS on your router and change it to Pi-Hole ip address. Once you have done that, the router will route all the DNS requests to your Pi-Hole and your Pi-Hole will start doing the work. 
+This is the most challenging part since this mostly depends on what your ISP allows and where is the option for your router; most people can just Google it and you will find but if your ISP doesn't allow it you may need to use another Wi-Fi in your household to do this. Find the setting for DNS on your router and change it to Pi-Hole ip address. Once you have done that, the router will route all the DNS requests to your Pi-Hole and your Pi-Hole will start doing the work. 
+![image](https://github.com/Cayacoa/PiHoleInstallation/assets/11259811/bc865c9e-c40d-46ea-9cab-8b84dba246c2)
 
 # Finally:
 Open a browser and type the IP address for your Pi-Hole and type the password that the last window gave you. You can change the password on the terminal if you prefer, by typing this in Terminal: pihole -a -p you will be prompt for a new password. 
